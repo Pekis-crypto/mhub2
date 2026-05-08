@@ -53,7 +53,7 @@ version = "1.0"
 version = "1.0"
 
 [dependencies.tokio]
-version = "1.4"
+version = "1.16"
 features = ["macros", "time"]
 [dev-dependencies.env_logger]
 version = "0.8"

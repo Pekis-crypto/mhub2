@@ -22,10 +22,10 @@ tokio = "1.4"
 tonic = "0.4"
 cosmos-sdk-proto = {git="http://github.com/cosmos/cosmos-rust", branch="main"}
 prost = "0.7"
-prost-types = "0.7"
+prost-types = "0.14"
 bytes = "1"
 
 [dev-dependencies]
 env_logger = "0.8"
-rand = "0.8"
+rand = "0.10"
 actix = "0.11"

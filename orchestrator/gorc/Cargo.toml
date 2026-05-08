@@ -21,7 +21,7 @@ web30 = {path = "../web30" }
 deep_space ={git="https://github.com/iqlusioninc/deep_space/", branch="zaki/tendermint_0_21"}
 clarity = "0.4.12"
 actix-rt = "2.2"
-rpassword = "5"
+rpassword = "7"
 bip32 = "0.2"
 k256 = { version = "0.9", features = ["pem"] }
 pkcs8 = { version = "0.7", features = ["pem"] }
